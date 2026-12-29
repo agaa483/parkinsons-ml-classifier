@@ -5,7 +5,7 @@ movement disorders that look similar? This project compares a 1D CNN on raw wris
 embeddings from THORPE (a wrist-accelerometer foundation model), and hand-built gyroscope
 features on the public PADS dataset.
 
-Built during an AI/ML internship at Jeani Health. The full write-up is in
+The full write-up is in
 [docs/writeup.pdf](docs/writeup.pdf).
 
 ## Status
